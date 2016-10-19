@@ -1,0 +1,77 @@
+# Garden International Pre-release
+
+# Preliminary work:
+
+You should download the [Monsters.txt](https://github.com/jamesabela/ASPrerelease/blob/master/Monsters.txt) file
+
+#Task 1
+
+A program is to be written to:
+* read the data values from the text file into a 1D array Monster
+* output each book title from the array
+
+## Task 1.1
+
+Write the **Pseudocode** for the program.
+
+## Task 1.2
+
+Write program code, in your chosen language, for the pseudocode design produced in TASK 1.1.
+
+## Extension Task
+
+Write **program code** to add a main menu to the program which shows:
+1. Display the file contents
+2. Search the array for a particular book
+3. End the program
+
+Write program code for menu option 2 as follows:
+The program will:
+* prompt the user for entry of a book title
+* input the book title
+* carry out a linear search of the **Book array** to output either: Monster Found or Monster Not Found
+
+#Task 2
+
+A second program is to be written to search the **file** for a particular monster. The program will:
+• prompt the user for entry of a monster title
+• input the monster title
+• carry out a linear search of the file to output either: Monster Found or Monster Not Found
+
+The pseudocode for this program is given below.
+The pseudocode assumes the exact number of books in the file is not known.
+
+OPENFILE "BOOK-FILE" FOR READ
+IsFound ← FALSE
+OUTPUT "Enter book"
+INPUT ThisBook
+REPEAT
+   READFILE "BOOK-FILE", FileBook
+   IF FileBook = ThisBook
+     THEN
+       IsFound ← TRUE
+       OUTPUT "BOOK FOUND"
+   ENDIF
+UNTIL IsFound = TRUE OR EOF("BOOK-FILE")
+IF IsFound = FALSE
+  THEN
+   OUTPUT "BOOK NOT FOUND"
+ENDIF
+
+Write **program code** from this pseudocode design.
+
+##Task 2.2
+
+Alternatively, the program design for TASK 2.1 could have been given as a program flowchart. 
+
+Make a **program flowchart** from the given pseudocode.
+
+
+
+# Permissions
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
