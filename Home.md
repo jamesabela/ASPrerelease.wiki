@@ -43,22 +43,23 @@ A second program is to be written to search the **file** for a particular monste
 The pseudocode for this program is given below.
 The pseudocode assumes the exact number of books in the file is not known.
 
-OPENFILE "BOOK-FILE" FOR READ
-IsFound ← FALSE
-OUTPUT "Enter book"
-INPUT ThisBook
-REPEAT
-   READFILE "BOOK-FILE", FileBook
-   IF FileBook = ThisBook
-     THEN
-       IsFound ← TRUE
-       OUTPUT "BOOK FOUND"
-   ENDIF
-UNTIL IsFound = TRUE OR EOF("BOOK-FILE")
-IF IsFound = FALSE
-  THEN
-   OUTPUT "BOOK NOT FOUND"
-ENDIF
+    OPENFILE "BOOK-FILE" FOR READ  
+    IsFound ← FALSE  
+    OUTPUT "Enter book"  
+    INPUT ThisBook  
+    REPEAT  
+      READFILE "BOOK-FILE", FileBook
+        IF FileBook = ThisBook
+          THEN
+            IsFound ← TRUE  
+            OUTPUT "BOOK FOUND"  
+        ENDIF  
+    UNTIL IsFound = TRUE OR EOF("BOOK-FILE")  
+
+    IF IsFound = FALSE  
+       THEN  
+         OUTPUT "BOOK NOT FOUND"  
+    ENDIF  
 
 Write **program code** from this pseudocode design.
 
