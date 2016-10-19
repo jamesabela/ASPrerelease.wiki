@@ -34,9 +34,9 @@ The program will:
 #Task 2
 
 A second program is to be written to search the **file** for a particular monster. The program will:
-• prompt the user for entry of a monster title
-• input the monster title
-• carry out a linear search of the file to output either: Monster Found or Monster Not Found
+* prompt the user for entry of a monster title
+* input the monster title
+* carry out a linear search of the file to output either: Monster Found or Monster Not Found
 
 #Task 2.1 Monster File Search
 
@@ -48,7 +48,7 @@ IsFound ← FALSE
 OUTPUT "Enter book"
 INPUT ThisBook
 REPEAT
-  READFILE "BOOK-FILE", FileBook
+   READFILE "BOOK-FILE", FileBook
    IF FileBook = ThisBook
      THEN
        IsFound ← TRUE
