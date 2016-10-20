@@ -88,6 +88,44 @@ returns the character at index position `Position` (counting from the start of t
 
 For example: `ONECHAR("Hockey", 4)` returns 'k'
 
+    CHARACTERCOUNT(ThisString : STRING) RETURNS INTEGER
+returns the number of characters in string `ThisString`.
+For example: `CHARACTERCOUNT("Real Madrid")` returns 11
+
+    SUBSTR(ThisString : STRING, Value1 : INTEGER, Value2 : INTEGER) RETURNS STRING
+returns a sub-string from within `ThisString`.
+`Value1` is the start index position (counting from the left, starting with 1).
+`Value2` is the final index position.
+
+For example: `SUBSTR("art nouveau", 5, 11)` returns "nouveau"
+
+##Conversion between data types (Pseudocode)
+
+   TONUM(ThisDigit : CHAR) RETURNS INTEGER
+For example: `TONUM('8')` returns integer 8
+
+   TOSTRING(ThisNumber : INTEGER or REAL) RETURNS STRING
+
+For example: 
+`TOSTRING(83)` returns "83"
+`TOSTRING(704.25)` returns "704.25"
+
+##Using ASCII character codes (Pseudocode)
+
+    CHR(ThisInteger : INTEGER) RETURNS CHAR
+For example: `CHR(65)` returns character 'A'
+
+   ASC(ThisCharacter : CHAR) RETURNS INTEGER
+For example: `ASC('A')` returns integer 65
+
+##Random Number Generator (Pseudocode)
+
+   RANDOM(Integer1 : INTEGER, Integer2 : INTEGER) RETURNS INTEGER
+generates a random integer in the range from Integer1 to Integer2 inclusive.
+For example: `RANDOM(10, 12)` returns either: 10, 11 or 12
+
+
+
 # Permissions
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
