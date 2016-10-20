@@ -69,7 +69,24 @@ Alternatively, the program design for TASK 2.1 could have been given as a progra
 
 Make a **program flowchart** from the given pseudocode.
 
+#Additional Pseudocode 
 
+## & Operator
+The & operator will be used to concatenate two strings. For example: "Birthday" & "Party"
+Evaluates to: "Birthday Party"
+
+##Built in functions
+
+Any high-level programming language will have many built-in functions for the programmer to use.
+It is appreciated that the three programming languages often implement these functions with very different syntax. Candidates should be familiar with the syntax used in their chosen programming language.
+If a built-in function is to be used in pseudocode on the examination paper, the function will be shown and explained. Examples of this follow.
+
+##String handling functions (Pseudocode)
+
+   ONECHAR(ThisString : STRING, Position: INTEGER) RETURNS CHAR
+returns the character at index position `Position` (counting from the start of the string with value 1) from the string `ThisString`.
+
+For example: `ONECHAR("Hockey", 4)` returns 'k'
 
 # Permissions
 
