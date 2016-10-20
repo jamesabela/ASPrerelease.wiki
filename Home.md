@@ -127,10 +127,32 @@ For example: `RANDOM(10, 12)` returns either: 10, 11 or 12
 
 #Task 3
 
+##Task 3.1 
+
 Write a program with the following specification.
 
-The user enters two integers 
+1. The user enters strings for: 
+* Name
+* Origin
+* Description
 
+2. The user enters integers in a range of 0 - 30 for the following fields:
+* Attack
+* Magical Force
+* Magical Defence
+* Defence
+* Intelligence
+* Health
+* Experience
+
+3. The program will then print a Monster Card
+
+##Extension Task 
+
+1. Create a game that compares the Monster entered with a random monster from Monsters.txt
+2. Append the new Monster to the text file
+3. Enable people to edit the data in the text file
+4. Create a Menu for all of these functions
 
 # Permissions
 
