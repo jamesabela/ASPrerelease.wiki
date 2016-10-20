@@ -156,7 +156,7 @@ Write a program with the following specification.
 
 #Task 4
 
-Use the functions above to evaluate the following expressions:
+Use the Addition Pseudocode functions above to evaluate the following expressions:
 
 1. ONECHAR("Tiger", 3)
 2. CHARACTERCOUNT("Great Pyramid of Giza")
@@ -170,11 +170,40 @@ Use the functions above to evaluate the following expressions:
     q ← SUBSTR(p, 8, 4)
 
 5. IDE ← "Integrated Development Environment"
+    
 
-Using the SUBSTR and/or ONECHAR functions, write expressions to return:
-(a) "Integrated"
-(b) "Development"
-(c) "IDE"
+    Using the SUBSTR and/or ONECHAR functions, write expressions to return:
+    
+
+    (a) "Integrated"
+
+
+    (b) "Development"
+
+
+    (c) "IDE"
+
+
+
+6. Use an ASCII code table to find the value for:
+
+
+    (a) (ASC('F') + 30) / 50
+
+
+    (b) 2 * (ASC(<Space>) + ASC('D'))
+
+7. Write the text string output by the following sequence of statements.
+
+
+    A ← "The answer is: "
+
+
+    B ← TOSTRING(42)
+
+
+    OUTPUT A & B
+
 
 # Permissions
 
