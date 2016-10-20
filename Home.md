@@ -8,7 +8,7 @@ You should download the [Monsters.txt](https://github.com/jamesabela/ASPrereleas
 
 A program is to be written to:
 * read the data values from the text file into a 1D array Monster
-* output each book title from the array
+* output each Monster title from the array
 
 ## Task 1.1
 
@@ -22,14 +22,14 @@ Write program code, in your chosen language, for the pseudocode design produced 
 
 Write **program code** to add a main menu to the program which shows:
 1. Display the file contents
-2. Search the array for a particular book
+2. Search the array for a particular Monster
 3. End the program
 
 Write program code for menu option 2 as follows:
 The program will:
-* prompt the user for entry of a book title
-* input the book title
-* carry out a linear search of the **Book array** to output either: Monster Found or Monster Not Found
+* prompt the user for entry of a Monster title
+* input the Monster title
+* carry out a linear search of the **Monster array** to output either: Monster Found or Monster Not Found
 
 #Task 2
 
@@ -41,7 +41,7 @@ A second program is to be written to search the **file** for a particular monste
 #Task 2.1 Monster File Search
 
 The pseudocode for this program is given below.
-The pseudocode assumes the exact number of books in the file is not known.
+The pseudocode assumes the exact number of Monsters in the file is not known.
 
     OPENFILE "MONSTER-FILE" FOR READ  
     IsFound ← FALSE  
