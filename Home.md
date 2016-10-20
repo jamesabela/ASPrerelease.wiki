@@ -154,6 +154,18 @@ Write a program with the following specification.
 3. Enable people to edit the data in the text file
 4. Create a Menu for all of these functions
 
+#Task 4
+
+Use the functions above to evaluate the following expressions:
+
+1. ONECHAR("Tiger", 3)
+2. CHARACTERCOUNT("Great Pyramid of Giza")
+3. TONUM('3') + TONUM('29')
+4. Analyse the following code
+
+       p ← "The" & "Titanic"
+       q ← SUBSTR(p, 8, 4)
+
 # Permissions
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
