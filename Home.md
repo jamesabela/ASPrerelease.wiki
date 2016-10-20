@@ -38,7 +38,7 @@ A second program is to be written to search the **file** for a particular monste
 * input the monster title
 * carry out a linear search of the file to output either: Monster Found or Monster Not Found
 
-#Task 2.1 Monster File Search
+##Task 2.1 Monster File Search
 
 The pseudocode for this program is given below.
 The pseudocode assumes the exact number of Monsters in the file is not known.
