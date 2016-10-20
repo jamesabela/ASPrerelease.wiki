@@ -101,7 +101,7 @@ For example: `SUBSTR("art nouveau", 5, 11)` returns "nouveau"
 
 ##Conversion between data types (Pseudocode)
 
-   TONUM(ThisDigit : CHAR) RETURNS INTEGER
+    TONUM(ThisDigit : CHAR) RETURNS INTEGER
 For example: `TONUM('8')` returns integer 8
 
    TOSTRING(ThisNumber : INTEGER or REAL) RETURNS STRING
@@ -120,10 +120,16 @@ For example: `ASC('A')` returns integer 65
 
 ##Random Number Generator (Pseudocode)
 
-   RANDOM(Integer1 : INTEGER, Integer2 : INTEGER) RETURNS INTEGER
-generates a random integer in the range from Integer1 to Integer2 inclusive.
+    RANDOM(Integer1 : INTEGER, Integer2 : INTEGER) RETURNS INTEGER
+
+  generates a random integer in the range from Integer1 to Integer2 inclusive.
 For example: `RANDOM(10, 12)` returns either: 10, 11 or 12
 
+#Task 3
+
+Write a program with the following specification.
+
+The user enters two integers 
 
 
 # Permissions
