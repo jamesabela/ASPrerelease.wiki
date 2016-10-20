@@ -43,22 +43,22 @@ A second program is to be written to search the **file** for a particular monste
 The pseudocode for this program is given below.
 The pseudocode assumes the exact number of books in the file is not known.
 
-    OPENFILE "BOOK-FILE" FOR READ  
+    OPENFILE "MONSTER-FILE" FOR READ  
     IsFound ← FALSE  
-    OUTPUT "Enter book"  
-    INPUT ThisBook  
+    OUTPUT "Enter Monster"  
+    INPUT ThisMonster  
     REPEAT  
-      READFILE "BOOK-FILE", FileBook
-        IF FileBook = ThisBook
+      READFILE "MONSTER-FILE", FileMonster
+        IF FileMonster = ThisMonster
           THEN
             IsFound ← TRUE  
-            OUTPUT "BOOK FOUND"  
+            OUTPUT "MONSTER FOUND"  
         ENDIF  
-    UNTIL IsFound = TRUE OR EOF("BOOK-FILE")  
+    UNTIL IsFound = TRUE OR EOF("MONSTER-FILE")  
 
     IF IsFound = FALSE  
        THEN  
-         OUTPUT "BOOK NOT FOUND"  
+         OUTPUT "MONSTER NOT FOUND"  
     ENDIF  
 
 Write **program code** from this pseudocode design.
