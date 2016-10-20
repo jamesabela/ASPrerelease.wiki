@@ -163,8 +163,18 @@ Use the functions above to evaluate the following expressions:
 3. TONUM('3') + TONUM('29')
 4. Analyse the following code
 
-       p ← "The" & "Titanic"
-       q ← SUBSTR(p, 8, 4)
+
+    p ← "The" & "Titanic"
+    
+
+    q ← SUBSTR(p, 8, 4)
+
+5. IDE ← "Integrated Development Environment"
+
+Using the SUBSTR and/or ONECHAR functions, write expressions to return:
+(a) "Integrated"
+(b) "Development"
+(c) "IDE"
 
 # Permissions
 
