@@ -151,8 +151,7 @@ Write a program with the following specification.
 
 1. Create a game that compares the Monster entered with a random monster from Monsters.txt
 2. Append the new Monster to the text file
-3. Enable people to edit the data in the text file
-4. Create a Menu for all of these functions
+3. Create a Menu for all of these functions
 
 #Task 4
 
