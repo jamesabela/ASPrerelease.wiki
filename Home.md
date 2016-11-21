@@ -7,7 +7,7 @@ You should download the [Monsters.txt](https://github.com/jamesabela/ASPrereleas
 #Task 1
 
 A program is to be written to:
-* read the data values from the text file into a 1D array Monster
+* read the data values (for each monster name) from the text file into a 1D array Monster
 * output each Monster title from the array
 
 ## Task 1.1
