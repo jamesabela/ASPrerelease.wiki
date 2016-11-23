@@ -131,12 +131,12 @@ For example: `RANDOM(10, 12)` returns either: 10, 11 or 12
 
 Write a program with the following specification.
 
-1. The user enters strings for: 
+The user enters strings for: 
 * Name
 * Origin
 * Description
 
-2. The user enters integers in a range of 0 - 30 for the following fields:
+The user enters integers in a range of 0 - 30 for the following fields:
 * Attack
 * Magical Force
 * Magical Defence
@@ -145,7 +145,7 @@ Write a program with the following specification.
 * Health
 * Experience
 
-3. The program will then print a Monster Card
+The program will then print a Monster Card
 
 ##Extension Task 
 
