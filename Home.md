@@ -4,7 +4,7 @@
 
 You should download the [Monsters.txt](https://github.com/jamesabela/ASPrerelease/blob/master/Monsters.txt) file
 
-#Task 1
+# Task 1
 
 A program is to be written to:
 * read the data values (for each monster name) from the text file into a 1D array Monster
@@ -31,14 +31,14 @@ The program will:
 * input the Monster title
 * carry out a linear search of the **Monster array** to output either: Monster Found or Monster Not Found
 
-#Task 2
+# Task 2
 
 A second program is to be written to search the **file** for a particular monster. The program will:
 * prompt the user for entry of a monster title
 * input the monster title
 * carry out a linear search of the file to output either: Monster Found or Monster Not Found
 
-##Task 2.1 Monster File Search
+## Task 2.1 Monster File Search
 
 The pseudocode for this program is given below.
 The pseudocode assumes the exact number of Monsters in the file is not known.
@@ -63,7 +63,7 @@ The pseudocode assumes the exact number of Monsters in the file is not known.
 
 Write **program code** from this pseudocode design.
 
-##Task 2.2
+## Task 2.2
 
 Alternatively, the program design for TASK 2.1 could have been given as a program flowchart. 
 
@@ -75,13 +75,13 @@ Make a **program flowchart** from the given pseudocode.
 The & operator will be used to concatenate two strings. For example: "Birthday" & "Party"
 Evaluates to: "Birthday Party"
 
-##Built in functions
+## Built in functions
 
 Any high-level programming language will have many built-in functions for the programmer to use.
 It is appreciated that the three programming languages often implement these functions with very different syntax. Candidates should be familiar with the syntax used in their chosen programming language.
 If a built-in function is to be used in pseudocode on the examination paper, the function will be shown and explained. Examples of this follow.
 
-##String handling functions (Pseudocode)
+## String handling functions (Pseudocode)
 
    ONECHAR(ThisString : STRING, Position: INTEGER) RETURNS CHAR
 returns the character at index position `Position` (counting from the start of the string with value 1) from the string `ThisString`.
@@ -99,7 +99,7 @@ returns a sub-string from within `ThisString`.
 
 For example: `SUBSTR("art nouveau", 5, 11)` returns "nouveau"
 
-##Conversion between data types (Pseudocode)
+## Conversion between data types (Pseudocode)
 
     TONUM(ThisDigit : CHAR) RETURNS INTEGER
 For example: `TONUM('8')` returns integer 8
@@ -110,7 +110,7 @@ For example:
 `TOSTRING(83)` returns "83"
 `TOSTRING(704.25)` returns "704.25"
 
-##Using ASCII character codes (Pseudocode)
+## Using ASCII character codes (Pseudocode)
 
     CHR(ThisInteger : INTEGER) RETURNS CHAR
 For example: `CHR(65)` returns character 'A'
@@ -118,16 +118,16 @@ For example: `CHR(65)` returns character 'A'
    ASC(ThisCharacter : CHAR) RETURNS INTEGER
 For example: `ASC('A')` returns integer 65
 
-##Random Number Generator (Pseudocode)
+## Random Number Generator (Pseudocode)
 
     RANDOM(Integer1 : INTEGER, Integer2 : INTEGER) RETURNS INTEGER
 
   generates a random integer in the range from Integer1 to Integer2 inclusive.
 For example: `RANDOM(10, 12)` returns either: 10, 11 or 12
 
-#Task 3
+# Task 3
 
-##Task 3.1 
+## Task 3.1 
 
 Write a program with the following specification.
 
@@ -147,13 +147,13 @@ The user enters integers in a range of 0 - 30 for the following fields:
 
 The program will then print a Monster Card
 
-##Extension Task 
+## Extension Task 
 
 1. Create a game that compares the Monster entered with a random monster from Monsters.txt
 2. Append the new Monster to the text file
 3. Create a Menu for all of these functions
 
-#Task 4
+# Task 4
 
 Use the Addition Pseudocode functions above to evaluate the following expressions:
 
