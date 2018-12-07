@@ -69,7 +69,7 @@ Alternatively, the program design for TASK 2.1 could have been given as a progra
 
 Make a **program flowchart** from the given pseudocode.
 
-#Additional Pseudocode 
+# Additional Pseudocode 
 
 ## & Operator
 The & operator will be used to concatenate two strings. For example: "Birthday" & "Party"
